@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172554">
+<meta name="description" content="Self Study Library in Liluah, Howrah. Check live seat availability and time slots.">
+<title>Self Study Library | Liluah, Howrah</title>
+<style>
+:root{--navy:#090f20;--blue:#172b4d;--gold:#e7b84b;--ink:#111827;--muted:#64748b;--cream:#fffdf6;--line:#e5eaf2}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#0b1220;line-height:1.6}
+a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+/* Subtle pointer-hover accents for headings and key text */
+h1,h2,h3,.feature b,.quote-grid blockquote,.hero-card strong,.stat{transition:color .25s ease,transform .25s ease}
+h2:hover,h3:hover,.feature b:hover,.hero-card strong:hover,.stat:hover{color:#c18a19}
+.quote-grid blockquote:hover{color:var(--gold);border-color:var(--gold);transform:translateY(-3px)}
+.hero-card:hover{border-color:var(--gold);box-shadow:0 10px 32px #e7b84b20}
+.brand:hover span,nav a:hover{color:var(--gold)}
+.btn{transition:background .25s ease,transform .25s ease,box-shadow .25s ease}.btn:hover{background:#f3ca68;transform:translateY(-2px);box-shadow:0 8px 22px #e7b84b40}
+
+header{background:#080e1c;color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 5px 20px #0f172a22}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.15rem;font-weight:950;letter-spacing:1px}.brand span{color:var(--gold)}nav{display:flex;gap:24px;font-size:.94rem;color:#e2e8f0}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#111827;padding:12px 19px;border-radius:10px;font-weight:900;border:0;cursor:pointer;box-shadow:0 5px 18px #e7b84b30}
+.hero{background:radial-gradient(circle at 85% 15%,#283858 0,#111d35 35%,#080e1c 78%);color:white;padding:76px 0 70px;overflow:hidden;border-bottom:1px solid #c99c3b}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:35px}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.04;margin:14px 0 18px;letter-spacing:-2px}.rotating-line{display:inline-block;color:var(--gold);min-height:1.08em;transition:opacity .65s ease,transform .65s ease}.rotating-line.is-changing{opacity:0;transform:translateY(12px)}.hero p{max-width:590px;color:#dbeafe;font-size:1.12rem}.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:24px;padding:28px;text-align:center;backdrop-filter:blur(5px)}.hero-icon{font-size:5rem}.hero-card strong{display:block;font-size:1.35rem}.hero-card small{color:#dbeafe}
+.stats{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px}.stat{font-weight:800}.stat span{display:block;color:#bfdbfe;font-size:.8rem;font-weight:500}
+section{padding:64px 0}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font-size:2rem;margin:0 0 8px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 24px #0f172a08}.feature b{display:block;font-size:1.05rem;margin:8px 0}.feature .ico{font-size:1.8rem}
+.fees{background:#f7f8fb}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 32px #0f172a0a}
+table{border-collapse:collapse;width:100%;min-width:760px;background:white}th,td{padding:14px 13px;text-align:center;border-bottom:1px solid var(--line)}th{background:var(--navy);color:white;font-size:.9rem}td:first-child{text-align:left;font-weight:800;background:#fff8e7}tr:last-child td{border-bottom:0}.price{font-weight:800;color:#1e3a8a}.note{color:var(--muted);font-size:.9rem;margin-top:14px}
+.addons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}.addon{background:#fff8e7;border:1px solid #f5df9f;padding:18px;border-radius:15px}.addon strong{font-size:1.25rem;color:var(--navy)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border-radius:18px;background:white;border:1px solid var(--line)}.num{width:34px;height:34px;display:grid;place-items:center;background:#dbeafe;color:var(--blue);border-radius:50%;font-weight:900}
+form{background:white;padding:26px;border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 32px #0f172a0a;max-width:760px;margin:auto}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-weight:700;font-size:.9rem}input,select,textarea{width:100%;margin-top:6px;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff}textarea{min-height:90px;resize:vertical}.full{grid-column:1/-1}.form-note{font-size:.82rem;color:var(--muted)}
+.contact{background:var(--navy);color:white}.contact-grid{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.contact p{color:#cbd5e1}.contact .btn{white-space:nowrap}
+footer{padding:22px 0;text-align:center;color:#aab3c4;font-size:.88rem;background:#080e1c}.quotes{background:#101a2d;color:#fff;padding:48px 0;border-top:1px solid #b88a2e;border-bottom:1px solid #b88a2e}.quote-label{text-align:center;color:var(--gold);font-weight:900;letter-spacing:3px;margin-bottom:22px}.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.quote-grid blockquote{margin:0;padding:20px;border:1px solid #b88a2e66;border-radius:14px;background:#ffffff08;color:#f8fafc;font-weight:800;font-size:1.05rem;text-align:center}.section-head h2{color:#111c33}.feature,.step,form{box-shadow:0 12px 28px #07101f12}.contact{background:#080e1c;border-top:1px solid #b88a2e}
+
+.nav-actions{display:flex;align-items:center;gap:10px;white-space:nowrap}.login-btn{background:transparent;color:#fff;border:1px solid #e7b84b;border-radius:10px;padding:10px 14px;font:inherit;font-weight:800;cursor:pointer}.login-btn:hover{background:#ffffff12;color:var(--gold)}
+.modal-backdrop{position:fixed;inset:0;background:#020617d9;display:none;align-items:center;justify-content:center;padding:12px;z-index:30;overflow-y:auto;-webkit-overflow-scrolling:touch}.modal-backdrop.open{display:flex}.auth-panel{position:relative;display:block;flex:0 1 440px;background:#fff;color:var(--ink);width:min(440px,100%);max-width:100%;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto;margin:auto;padding:24px;border:0;border-radius:20px;box-shadow:0 24px 80px #0008;text-align:center;overscroll-behavior:contain}.auth-panel h2{font-size:1.45rem;line-height:1.2}.auth-panel .email-auth{background:transparent;padding:0;border:0;box-shadow:none;max-width:none;margin:0}.auth-panel input{min-width:0}.auth-panel .auth-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.auth-panel button{touch-action:manipulation}.auth-panel h2{margin:8px 0;color:#111c33}.auth-panel>p{color:#64748b;font-size:.93rem}.auth-mark{font-size:2.7rem}.modal-close{position:absolute;right:14px;top:10px;border:0;background:#f1f5f9;border-radius:50%;width:34px;height:34px;font-size:1.5rem;cursor:pointer}.google-btn{width:100%;display:flex;justify-content:center;align-items:center;gap:12px;background:#fff;border:1px solid #cbd5e1;border-radius:11px;padding:13px;font-weight:800;font-size:1rem;cursor:pointer}.google-btn span{font-weight:900;color:#4285f4;font-size:1.25rem}.google-btn:hover{background:#f8fafc}.auth-divider{display:flex;align-items:center;gap:10px;color:#94a3b8;font-size:.78rem;margin:16px 0}.auth-divider:before,.auth-divider:after{content:"";height:1px;background:#e2e8f0;flex:1}.email-auth{text-align:left;display:grid;gap:9px}.email-auth label{font-size:.82rem;font-weight:800;color:#334155}.email-auth input{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit}.auth-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:4px}.auth-actions button{padding:11px 8px;border:0;border-radius:10px;background:#172b4d;color:#fff;font-weight:800;cursor:pointer}.auth-actions button.secondary{background:#e7b84b;color:#111827}.text-link{border:0;background:none;color:#1d4ed8;text-decoration:underline;cursor:pointer;padding:5px;font:inherit;font-size:.82rem}.auth-status{font-size:.83rem;color:#b45309;min-height:1.2em;margin:3px 0}.auth-foot{font-size:.8rem!important;margin-top:18px}.student-dashboard{margin-top:18px;padding:18px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;text-align:left}.student-dashboard h3{margin:5px 0}.student-dashboard p{overflow-wrap:anywhere}.signed-in-label{font-size:.7rem;letter-spacing:1.5px;color:#15803d;font-weight:900}.dashboard-note{font-size:.86rem;color:#475569}.logout-btn{border:0;border-radius:9px;padding:10px 14px;background:#172b4d;color:#fff;font-weight:800;cursor:pointer}
+@media(max-width:760px){
+ .modal-backdrop{padding:8px;align-items:center}
+ .auth-panel{flex-basis:440px;width:100%;max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);padding:20px 16px;border-radius:16px}
+ .auth-mark{font-size:2.2rem}
+ .auth-panel h2{font-size:1.3rem}
+ .auth-panel>p{font-size:.88rem}
+ .auth-actions{gap:8px}
+ .auth-actions button{font-size:.88rem;padding:12px 6px}
+
+nav{display:none}.nav{height:auto;min-height:64px;padding:10px 0;gap:8px}.brand{font-size:.88rem;letter-spacing:.2px}.nav-actions{gap:6px}.nav-actions .btn,.login-btn{font-size:.72rem;padding:9px 9px;white-space:nowrap}
+.hero-grid{grid-template-columns:1fr;gap:24px}.hero{padding:42px 0}.hero h1{font-size:clamp(2.25rem,10vw,3.2rem);letter-spacing:-1.2px}.hero p{font-size:1rem}.hero-card{max-width:100%;padding:22px}.hero-icon{font-size:3.5rem}.stats{gap:14px 22px}.stat{font-size:.95rem}
+section{padding:42px 0}.section-head{margin-bottom:22px}.section-head h2{font-size:1.65rem;line-height:1.2}.features,.addons,.steps,.quote-grid{grid-template-columns:1fr;gap:12px}.feature,.step{padding:18px}.table-wrap{overflow:visible;border:0;box-shadow:none}table{min-width:0;width:100%;display:block;background:transparent}thead{display:none}tbody{display:grid;gap:12px}tbody tr{display:block;background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 5px 16px #0f172a0a}td,td:first-child{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:right;padding:11px 13px;font-size:.92rem;background:#fff;border-bottom:1px solid var(--line)}td:first-child{display:block;text-align:left;background:#fff8e7;font-weight:900;font-size:1rem}td:not(:first-child)::before{content:attr(data-label);font-weight:700;color:var(--muted);text-align:left}.price{color:#1e3a8a}.addons{margin-top:16px}.note{font-size:.84rem}.form-grid{grid-template-columns:1fr;gap:12px}.full{grid-column:auto}form{padding:18px}.contact-grid{display:block}.contact .btn{margin-top:10px}.contact h2{font-size:1.5rem}.quotes{padding:38px 0}.quote-grid blockquote{font-size:.98rem;padding:17px}
+}
+
+/* Clear library-first landing hero */
+.hero{position:relative;padding:76px 0 64px;background:radial-gradient(ellipse at 78% 42%,#263b60 0,#142440 34%,#080e1c 76%);border-bottom:1px solid #c99c3b}
+.hero-grid{grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,68px);min-height:490px}
+.library-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 13px;border:1px solid #e7b84b66;border-radius:30px;background:#e7b84b12;color:#f7d98e;font-size:.72rem;font-weight:900;letter-spacing:1.35px;margin-bottom:22px}
+.badge-dot{width:8px;height:8px;border-radius:50%;background:#e7b84b;box-shadow:0 0 0 5px #e7b84b22}
+.hero .eyebrow{font-size:.75rem;letter-spacing:3px;color:#d8b65e}
+.library-title{font-size:clamp(3.6rem,7.2vw,6.3rem);line-height:.88;letter-spacing:-.065em;margin:13px 0 22px;font-weight:1000;color:#fff;text-shadow:0 8px 35px #0005}
+.library-title span{color:var(--gold)}
+.hero-lead{font-size:clamp(1.15rem,2vw,1.48rem)!important;line-height:1.35;font-weight:800;color:#fff!important;margin:0 0 12px}
+.hero-description{font-size:1rem!important;line-height:1.75;color:#cbd8ec!important;max-width:560px}
+.hero-buttons{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:26px}
+.hero-buttons .btn{padding:14px 20px}
+.hero-secondary{font-weight:800;color:#fff;border-bottom:1px solid #e7b84b;padding:8px 0}
+.hero-locations{display:flex;align-items:center;gap:10px;color:#d5dfef;font-size:.9rem;margin-top:25px;font-weight:700}
+.hero-locations i{width:4px;height:4px;background:var(--gold);border-radius:50%}
+.hero .stats{gap:28px;margin-top:26px;padding-top:19px;border-top:1px solid #ffffff20}
+.hero .stat{font-size:1.35rem;color:#fff}.hero .stat span{font-size:.76rem;color:#b9c9df;margin-top:1px}
+.hero-visual{position:relative;min-height:420px;display:flex;align-items:center;justify-content:center}
+.visual-glow{position:absolute;width:88%;height:82%;border-radius:50%;background:#e7b84b18;filter:blur(48px)}
+.study-illustration{position:relative;width:min(100%,450px);height:360px;border:1px solid #ffffff30;border-radius:28px;background:linear-gradient(145deg,#314766,#172943 62%,#101b2e);box-shadow:0 30px 80px #0006;overflow:hidden}
+.window-frame{position:absolute;top:38px;left:42px;width:150px;height:125px;border:8px solid #d5dfeb;border-bottom-width:12px;border-radius:5px;background:#9fc7d9;box-shadow:0 8px 20px #0002}
+.window-sky{position:absolute;inset:0;background:linear-gradient(#8fc4d8 0 58%,#d7e8d9 58%);opacity:.9}
+.window-line{position:absolute;top:0;bottom:0;left:48%;width:6px;background:#e7edf2}.window-line.second{top:53%;left:0;right:0;bottom:auto;width:auto;height:6px}
+.shelf{position:absolute;right:30px;top:42px;width:150px;height:12px;background:#b98b55;border-radius:3px;box-shadow:0 48px 0 #b98b55}
+.shelf span{position:relative;display:inline-block;width:17px;height:38px;margin:0 3px 0 8px;top:-35px;background:#e9bd69;border-radius:3px 3px 0 0;transform:rotate(-4deg)}
+.shelf span:nth-child(2){height:31px;background:#8fb0a6;top:-29px}.shelf span:nth-child(3){height:42px;background:#d98e75;top:-39px}.shelf span:nth-child(4){height:34px;background:#d9dce5;top:-31px}.shelf span:nth-child(5){height:40px;background:#8d9fc2;top:-37px}
+.desk{position:absolute;left:8%;right:8%;bottom:73px;height:17px;background:linear-gradient(#d7a96c,#98683f);border-radius:5px;box-shadow:0 10px 0 #0002}
+.desk-leg{position:absolute;bottom:20px;width:12px;height:55px;background:#9c704a}.desk-leg.left{left:15%}.desk-leg.right{right:15%}
+.desk-lamp{position:absolute;left:75px;bottom:91px;width:70px;height:125px}
+.lamp-base{position:absolute;bottom:0;left:15px;width:54px;height:9px;border-radius:50%;background:#d9b36d}
+.lamp-arm{position:absolute;bottom:7px;left:39px;width:7px;height:88px;background:#d9b36d;transform:rotate(23deg);transform-origin:bottom;border-radius:5px}
+.lamp-shade{position:absolute;top:10px;left:16px;width:58px;height:34px;background:#e7b84b;clip-path:polygon(20% 0,100% 0,78% 100%,0 100%);transform:rotate(14deg);z-index:1}
+.book-stack{position:absolute;bottom:91px;right:83px;display:grid;gap:3px;transform:rotate(-4deg)}
+.book-stack b{display:block;width:83px;height:12px;border-radius:3px;background:#d9876c;border-bottom:3px solid #a85c4c}
+.book-stack b:nth-child(2){background:#8eabc4;border-color:#627e9a;width:91px}.book-stack b:nth-child(3){background:#e8c36d;border-color:#bd9342;width:77px}
+.open-book{position:absolute;bottom:92px;left:43%;width:100px;height:35px;background:#f7f0dc;border-radius:5px 5px 2px 2px;transform:rotate(-3deg);box-shadow:0 4px 0 #b7a98b}
+.open-book span{position:absolute;top:7px;left:15px;width:28px;height:2px;background:#c4b99f;box-shadow:0 7px #c4b99f,0 14px #c4b99f}
+.open-book span:nth-child(2){left:56px}.open-book span:nth-child(3){left:48px;top:0;width:2px;height:32px;background:#d3c6a7;box-shadow:none}
+.chair{position:absolute;bottom:22px;left:40%;width:90px;height:100px}
+.chair-back{position:absolute;left:14px;top:0;width:62px;height:58px;background:#bd8063;border:6px solid #e1a17e;border-radius:18px 18px 7px 7px}
+.chair-seat{position:absolute;left:5px;top:53px;width:82px;height:15px;background:#d99b77;border-radius:7px}
+.chair-leg{position:absolute;left:43px;top:66px;width:7px;height:32px;background:#b77b5e}
+.plant{position:absolute;right:28px;bottom:90px;width:35px;height:58px}
+.plant b{position:absolute;bottom:0;left:5px;width:27px;height:24px;background:#c47b51;clip-path:polygon(8% 0,92% 0,78% 100%,22% 100%)}
+.plant span{position:absolute;bottom:19px;left:15px;width:12px;height:32px;background:#80a98c;border-radius:100% 0 100% 0;transform:rotate(-25deg);transform-origin:bottom}
+.plant span:nth-child(2){left:5px;transform:rotate(-55deg);height:25px}.plant span:nth-child(3){left:21px;transform:rotate(28deg);height:26px}
+.visual-caption{position:absolute;bottom:3px;right:0;display:flex;align-items:center;gap:12px;padding:13px 19px;background:#fff;color:#15223a;border-radius:14px;box-shadow:0 15px 40px #0005}
+.caption-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#fff3d1;color:#a87919;font-size:1.2rem}
+.visual-caption strong,.visual-caption small{display:block}.visual-caption strong{font-size:.78rem;letter-spacing:1px}.visual-caption small{font-size:.75rem;color:#64748b}
+@media(max-width:760px){
+ .hero{padding:38px 0 42px}.hero-grid{grid-template-columns:1fr;gap:22px;min-height:0}
+ .library-badge{font-size:.61rem;letter-spacing:.8px;margin-bottom:17px}
+ .library-title{font-size:clamp(3.35rem,15vw,5.3rem);margin:10px 0 17px}
+ .hero-lead{font-size:1.15rem!important}.hero-description{font-size:.94rem!important}
+ .hero-buttons{gap:13px;margin-top:20px}.hero-buttons .btn{width:100%;text-align:center}
+ .hero-locations{font-size:.78rem;gap:7px;flex-wrap:wrap;margin-top:20px}
+ .hero .stats{gap:14px 22px;margin-top:20px;padding-top:15px}
+ .hero .stat{font-size:1.15rem}.hero .stat span{font-size:.7rem}
+ .hero-visual{min-height:300px;margin-top:3px}
+ .study-illustration{height:275px;border-radius:20px;transform:scale(.98)}
+ .window-frame{top:28px;left:25px;width:118px;height:95px;border-width:6px}
+ .shelf{right:20px;top:32px;transform:scale(.8);transform-origin:top right}
+ .desk{bottom:55px}.desk-leg{bottom:5px;height:43px}
+ .desk-lamp{left:43px;bottom:70px;transform:scale(.8);transform-origin:bottom left}
+ .book-stack{bottom:72px;right:48px;transform:scale(.8) rotate(-4deg);transform-origin:bottom right}
+ .open-book{bottom:72px;left:39%;transform:scale(.8) rotate(-3deg)}
+ .chair{bottom:5px;left:37%;transform:scale(.8);transform-origin:bottom}
+ .plant{right:14px;bottom:70px;transform:scale(.8);transform-origin:bottom right}
+ .visual-caption{bottom:-2px;right:8px;padding:10px 13px}
+}
+@media(min-width:761px) and (max-width:980px){.hero-grid{grid-template-columns:1fr  .85fr;gap:22px}.library-title{font-size:clamp(3.5rem,7vw,5rem)}.study-illustration{height:320px}}
+
+
+/* Polished interactions, FAQ accordion and gentle motion */
+html{scroll-behavior:smooth}
+.feature,.step,.addon,.faq-item,.hero-card,.promise-link{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease,background .28s ease}
+.feature:hover,.step:hover,.addon:hover{transform:translateY(-6px);box-shadow:0 18px 38px #0f172a18;border-color:#e7b84b}
+.feature:hover .ico{transform:scale(1.14) rotate(-4deg)}
+.feature .ico{display:inline-block;transition:transform .28s ease}
+h1,h2,h3,p,.brand,.btn,.hero-secondary,.hero-locations,.faq-item summary{transition:color .25s ease,text-shadow .25s ease,letter-spacing .25s ease}
+.section-head h2:hover,.feature b:hover,.step h3:hover,.contact h2:hover{color:#b9851e;text-shadow:0 5px 18px #e7b84b30}
+.btn:hover{letter-spacing:.3px}
+.hero-secondary:hover{color:var(--gold);letter-spacing:.3px}
+.changing-word{display:inline-block;color:var(--gold);animation:wordGlow 3.8s ease-in-out infinite}
+@keyframes wordGlow{0%,100%{opacity:1;transform:translateY(0);text-shadow:0 0 0 transparent}45%{opacity:.68;transform:translateY(-2px);text-shadow:0 0 22px #e7b84b88}}
+.promise-section{padding:35px 0;background:#fff;border-bottom:1px solid #e8edf4}
+.promise-grid{display:grid;grid-template-columns:1fr 1.1fr auto;align-items:center;gap:28px}
+.promise-kicker{font-size:.7rem;letter-spacing:2px;font-weight:900;color:#a87919}
+.promise-grid h2{font-size:clamp(1.7rem,3vw,2.35rem);line-height:1.1;margin:7px 0 0;color:#101b31}
+.promise-grid h2 span{color:#b9851e}
+.promise-grid p{margin:0;color:#64748b;max-width:460px}
+.promise-link{padding:13px 17px;border:1px solid #e7b84b;border-radius:12px;font-weight:900;color:#172b4d;white-space:nowrap}
+.promise-link:hover{background:#fff6df;transform:translateY(-3px);box-shadow:0 9px 22px #e7b84b30}
+.promise-link b{margin-left:8px;color:#b9851e}
+.faq-section{background:#f7f8fb;padding:66px 0}
+.faq-eyebrow{color:#b9851e!important;margin-bottom:7px}
+.faq-list{max-width:850px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid #e3e8f0;border-radius:15px;overflow:hidden;box-shadow:0 5px 18px #0f172a07}
+.faq-item[open]{border-color:#e7b84b;box-shadow:0 12px 28px #0f172a10}
+.faq-item summary{list-style:none;display:flex;align-items:center;gap:15px;padding:18px 20px;cursor:pointer;font-weight:850;color:#17233b}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover{color:#a87919}
+.faq-number{font-size:.72rem;letter-spacing:1px;color:#b9851e;font-weight:950}
+.faq-plus{margin-left:auto;position:relative;flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#fff5d9;border:1px solid #f1d991}
+.faq-plus:before,.faq-plus:after{content:"";position:absolute;left:8px;right:8px;top:13px;height:2px;background:#a87919;border-radius:2px;transition:transform .25s ease}
+.faq-plus:after{transform:rotate(90deg)}
+.faq-item[open] .faq-plus:after{transform:rotate(0)}
+.faq-answer{padding:0 65px 18px;color:#64748b;animation:faqReveal .25s ease}
+.faq-answer p{margin:0;line-height:1.75}
+@keyframes faqReveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+.faq-bottom{max-width:850px;margin:22px auto 0;padding:16px 20px;border-radius:13px;background:#172b4d;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.faq-bottom span{color:#d7e1ef}.faq-bottom a{color:#f3ce75;font-weight:900}
+.quote-strip{padding:24px 0;background:#101a2d;color:#fff;border-top:1px solid #b88a2e;border-bottom:1px solid #b88a2e}
+.quote-strip-inner{display:flex;align-items:center;justify-content:center;gap:18px;text-align:center}
+.quote-mark{font-family:Georgia,serif;font-size:4rem;line-height:.7;color:#e7b84b}
+.quote-strip p{margin:0}.quote-strip strong,.quote-strip small{display:block}.quote-strip strong{font-size:1.08rem;letter-spacing:.3px}.quote-strip small{color:#bdc9da;margin-top:3px}
+.quote-star{color:#e7b84b;font-size:1.3rem}
+@media(max-width:760px){
+ .promise-section{padding:28px 0}.promise-grid{grid-template-columns:1fr;gap:12px}.promise-grid p{font-size:.92rem}.promise-link{justify-self:start}
+ .faq-section{padding:43px 0}.faq-item summary{padding:15px 13px;gap:10px;font-size:.92rem}.faq-number{font-size:.65rem}
+ .faq-plus{flex-basis:27px;width:27px;height:27px}.faq-plus:before,.faq-plus:after{left:7px;right:7px;top:12px}
+ .faq-answer{padding:0 48px 15px 43px;font-size:.9rem}
+ .faq-bottom{align-items:flex-start;flex-direction:column;padding:15px}
+ .quote-strip{padding:20px 0}.quote-strip-inner{gap:10px}.quote-strip strong{font-size:.94rem}.quote-strip small{font-size:.78rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Live seat board */
+.seat-section{background:linear-gradient(180deg,#f8fafc,#eef3f9)}.seat-toolbar{display:flex;align-items:end;justify-content:space-between;gap:18px;background:#fff;padding:18px;border:1px solid #e2e8f0;border-radius:18px;box-shadow:0 10px 28px #0f172a0a}.slot-picker{width:min(360px,100%)}.slot-picker label{display:block;font-weight:800}.slot-picker select{margin-top:6px}.seat-legend{display:flex;gap:18px;flex-wrap:wrap;color:#475569;font-size:.9rem;font-weight:700}.seat-legend span{display:flex;align-items:center;gap:7px}.legend-dot{width:11px;height:11px;border-radius:50%;display:inline-block}.legend-dot.available{background:#16a34a}.legend-dot.booked{background:#dc2626}.seat-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.seat-summary>div{background:#fff;border:1px solid #e2e8f0;border-radius:15px;padding:14px;text-align:center}.seat-summary strong{display:block;font-size:1.7rem;color:#172b4d;line-height:1.2}.seat-summary span{font-size:.82rem;color:#64748b;font-weight:700}.seat-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:10px}.seat-card{border:1px solid #bbf7d0;background:#f0fdf4;color:#166534;border-radius:12px;padding:12px 5px;text-align:center;font-weight:900;min-height:70px;display:flex;flex-direction:column;justify-content:center;gap:2px}.seat-card small{font-size:.68rem;font-weight:800}.seat-card.is-booked{background:#fff1f2;border-color:#fecdd3;color:#be123c}.seat-loading{grid-column:1/-1;text-align:center;padding:32px;color:#64748b;background:white;border-radius:14px}.seat-board-message{text-align:center;color:#64748b;font-size:.86rem;margin:14px 0 0}.seat-admin-panel{margin-top:34px;padding:22px;background:#0f1b31;color:#fff;border:1px solid #c99c3b;border-radius:20px;box-shadow:0 18px 40px #0f172a20}.admin-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:18px}.admin-heading h3{margin:5px 0;color:#fff;font-size:1.35rem}.admin-heading p{margin:0;color:#cbd5e1;font-size:.86rem}.admin-badge{font-size:.7rem;letter-spacing:1.8px;font-weight:900;color:#f5c95c}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.admin-card{background:#fff;color:#111827;border-radius:15px;padding:18px}.admin-card h4{margin:0 0 12px;color:#172b4d}.admin-card label{display:block;margin-top:9px;font-size:.82rem}.admin-card input,.admin-card select{margin-top:4px;padding:10px}.admin-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.admin-actions button,.admin-secondary{border:0;border-radius:9px;padding:10px 13px;font-weight:900;cursor:pointer}.admin-primary{background:#172b4d;color:white}.admin-danger{background:#fee2e2;color:#991b1b}.admin-secondary{background:#f5c95c;color:#111827}.admin-message{min-height:1.2em;font-size:.82rem;color:#166534;margin:8px 0 0}.admin-hint,.admin-security-note{font-size:.78rem;color:#64748b}.admin-security-note{color:#cbd5e1;margin:14px 0 0}.seat-card:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #e7b84b;outline-offset:2px}
+@media(max-width:760px){.seat-toolbar{align-items:stretch;flex-direction:column;padding:14px}.slot-picker{width:100%}.seat-legend{justify-content:flex-start}.seat-summary{gap:8px}.seat-summary>div{padding:11px 5px}.seat-summary strong{font-size:1.35rem}.seat-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.seat-card{min-height:62px;padding:9px 3px}.seat-admin-panel{padding:14px;margin-top:24px}.admin-heading{align-items:flex-start}.admin-grid{grid-template-columns:1fr}.admin-card{padding:14px}.admin-actions button{flex:1}.admin-heading h3{font-size:1.1rem}}
+@media(min-width:761px) and (max-width:1050px){.seat-grid{grid-template-columns:repeat(8,minmax(0,1fr))}}
+
+</style>
+
+<style>
+/* Final facilities and affordability-banner polish */
+.facilities-section{padding:72px 0;background:#f8fafc}
+.facilities-section .section-head{max-width:780px;margin:0 auto 34px;text-align:center}
+.facilities-section .section-head .eyebrow{color:#b9851e;font-weight:900;letter-spacing:2px;font-size:.72rem;margin-bottom:10px}
+.facilities-section .section-head h2{font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.12}
+.facilities-section .features{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.facilities-section .feature{min-height:178px;padding:25px 23px;background:#fff;border:1px solid #e5eaf1;border-radius:20px;box-shadow:0 8px 25px #0f172a08}
+.facilities-section .feature .ico{font-size:2rem;margin-bottom:14px}
+.facilities-section .feature b{display:block;font-size:1.04rem;margin-bottom:8px;color:#172b4d}
+.facilities-section .feature span{display:block;color:#64748b;line-height:1.65;font-size:.94rem}
+.price-highlight{position:relative;overflow:hidden;padding:64px 0;background:linear-gradient(120deg,#10233f 0%,#183b60 55%,#8b641b 150%);color:#fff;text-align:center}
+.price-highlight:before,.price-highlight:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;pointer-events:none}
+.price-highlight:before{width:340px;height:340px;left:-145px;top:-190px}
+.price-highlight:after{width:420px;height:420px;right:-180px;bottom:-290px}
+.price-highlight-inner{position:relative;z-index:1;max-width:900px;margin:auto}
+.price-kicker{display:inline-block;color:#f4d68b;font-size:.76rem;font-weight:900;letter-spacing:3px;margin-bottom:13px}
+.price-highlight h2{font-size:clamp(1.8rem,4.4vw,3.25rem);line-height:1.12;letter-spacing:.4px;margin:0 auto 14px;max-width:850px}
+.price-highlight p{color:#e1e8f0;font-size:1.05rem;margin:0 auto 25px}
+.price-cta{display:inline-flex;align-items:center;gap:14px;padding:14px 22px;border-radius:999px;background:#f2c968;color:#172b4d;font-weight:950;text-decoration:none;box-shadow:0 10px 25px #0003;transition:transform .25s ease,background .25s ease}
+.price-cta:hover{transform:translateY(-3px);background:#ffdc87}
+.price-cta span{font-size:1.2rem}
+@media(max-width:900px){.facilities-section .features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+ .facilities-section{padding:48px 0}
+ .facilities-section .section-head{margin-bottom:24px}
+ .facilities-section .features{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .facilities-section .feature{min-height:0;padding:17px 14px;border-radius:15px}
+ .facilities-section .feature .ico{font-size:1.65rem;margin-bottom:9px}
+ .facilities-section .feature b{font-size:.94rem;line-height:1.3}
+ .facilities-section .feature span{font-size:.82rem;line-height:1.5}
+ .price-highlight{padding:48px 18px}
+ .price-highlight p{font-size:.94rem}
+ .price-cta{padding:13px 18px;font-size:.9rem}
+ .faq-section{padding:48px 0}
+ .faq-item summary{padding:15px 14px;gap:10px;font-size:.94rem}
+ .faq-answer{padding:0 15px 15px}
+}
+@media(max-width:360px){.facilities-section .features{grid-template-columns:1fr}}
+</style>
+
+
+<style>
+/* Compact, responsive finishing touches */
+.facilities-section{padding:46px 0}
+.facilities-section .section-head{margin-bottom:22px}
+.facilities-section .features{gap:13px}
+.facilities-section .feature{min-height:145px;padding:19px 20px}
+.facilities-section .feature .ico{font-size:1.75rem;margin-bottom:8px}
+.facilities-section .feature b{margin:4px 0 6px}
+.price-highlight{padding:48px 0}
+.auth-panel{
+  flex:0 1 400px;width:min(400px,100%);padding:17px 20px;
+  max-height:calc(100dvh - 32px);overflow-y:auto;
+}
+.auth-mark{font-size:2.1rem;line-height:1.1}
+.auth-panel h2{font-size:1.25rem;margin:5px 0}
+.auth-panel>p{font-size:.84rem;margin:6px 0 10px;line-height:1.4}
+.google-btn{padding:10px;font-size:.92rem}
+.auth-divider{margin:10px 0}
+.auth-panel .email-auth{gap:6px}
+.auth-panel .email-auth label{font-size:.78rem}
+.auth-panel .email-auth input{padding:9px 10px;margin-top:3px}
+.auth-actions{gap:8px;margin-top:3px}
+.auth-actions button{padding:9px 7px}
+.auth-status{margin:0;min-height:1em}
+.auth-foot{margin:8px 0 0!important}
+.student-dashboard{margin-top:10px;padding:12px}
+.changing-word{display:inline-block;color:var(--gold);font-weight:900;animation:wordGlow 4.5s ease-in-out infinite}
+@media(max-width:760px){
+ .facilities-section{padding:34px 0}
+ .facilities-section .section-head{margin-bottom:17px}
+ .facilities-section .features{gap:9px}
+ .facilities-section .feature{padding:13px 11px}
+ .facilities-section .feature .ico{font-size:1.45rem;margin-bottom:5px}
+ .facilities-section .feature b{font-size:.88rem;margin:3px 0 5px}
+ .facilities-section .feature span{font-size:.78rem;line-height:1.4}
+ .price-highlight{padding:36px 16px}
+ .auth-panel{padding:14px 14px;max-height:calc(100dvh - 20px);border-radius:14px}
+ .auth-mark{font-size:1.8rem}
+ .auth-panel h2{font-size:1.15rem}
+ .auth-panel>p{font-size:.8rem}
+ .google-btn{padding:9px}
+ .auth-divider{margin:8px 0}
+ .auth-panel .email-auth input{padding:8px}
+ .auth-actions button{font-size:.82rem;padding:9px 5px}
+}
+@media(prefers-reduced-motion:reduce){.changing-word{animation:none}}
+</style>
+
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">SELF STUDY <span>LIBRARY</span></a><nav><a href="#features">Facilities</a><a href="#fees">Fees</a><a href="#faq">FAQs</a><a href="#join">Enquiry</a><a href="#contact">Contact</a></nav><div class="nav-actions"><button class="login-btn" id="loginOpen" type="button">Login / Sign Up</button><a class="btn" href="#join">Join the Library</a></div></div></header>
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="library-badge"><span class="badge-dot"></span> YOUR DAILY SPACE TO STUDY & SUCCEED</div>
+      <div class="eyebrow">QUIET • FOCUSED • DISCIPLINED</div>
+      <h1 class="library-title">SELF STUDY<br><span>LIBRARY</span></h1>
+      <p class="hero-lead">A dedicated study space for students who are serious about their <span class="changing-word" id="changingWord">goals.</span></p>
+      <p class="hero-description">Come with a plan. Find your focus. Build your future. Choose a comfortable time slot and a membership plan that fits your routine.</p>
+      <div class="hero-buttons">
+        <a class="btn" href="#fees">Explore Membership Plans <span aria-hidden="true">→</span></a>
+        <a class="hero-secondary" href="#join">Enquire for a Seat</a>
+      </div>
+      <div class="hero-locations"><span>📍</span> Liluah, Howrah</div>
+      <div class="stats">
+        <div class="stat">50 <span>Study seats</span></div>
+        <div class="stat">10 <span>Flexible time slots</span></div>
+        <div class="stat">₹0 <span>Registration fee</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-glow"></div>
+      <div class="study-illustration" aria-label="Illustration of a quiet library study desk">
+        <div class="window-frame"><div class="window-sky"></div><div class="window-line"></div><div class="window-line second"></div></div>
+        <div class="shelf"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="desk-lamp"><div class="lamp-shade"></div><div class="lamp-arm"></div><div class="lamp-base"></div></div>
+        <div class="book-stack"><b></b><b></b><b></b></div>
+        <div class="open-book"><span></span><span></span><span></span></div>
+        <div class="desk"></div><div class="desk-leg left"></div><div class="desk-leg right"></div>
+        <div class="chair"><div class="chair-back"></div><div class="chair-seat"></div><div class="chair-leg"></div></div>
+        <div class="plant"><span></span><span></span><span></span><b></b></div>
+      </div>
+      <div class="visual-caption"><span class="caption-icon">✦</span><div><strong>FOCUS MODE: ON</strong><small>Make every study hour count.</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="facilities-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">MADE FOR YOUR DAILY STUDY ROUTINE</div>
+      <h2>Premium Facilities. Student-Friendly Comfort.</h2>
+      <p>Everything you need for a <span class="changing-word" id="facilityMovingWord">comfortable</span>, focused and consistent study routine.</p>
+    </div>
+    <div class="features">
+      <div class="feature"><div class="ico">❄️</div><b>Air-Conditioned Space</b><span>Stay comfortable and focused during your study hours.</span></div>
+      <div class="feature"><div class="ico">💧</div><b>Mineral Water</b><span>Drinking water facility available for members.</span></div>
+      <div class="feature"><div class="ico">🔌</div><b>Charging Points</b><span>Convenient charging points for your study devices.</span></div>
+      <div class="feature"><div class="ico">🍱</div><b>Separate Dining Cabin</b><span>A separate space to have your meals without disturbing the study area.</span></div>
+            <div class="feature"><div class="ico">🪑</div><b>50 Study Seats</b><span>A dedicated seat for a peaceful and productive study session.</span></div>
+      <div class="feature"><div class="ico">🕒</div><b>Flexible Time Slots</b><span>Choose a study slot that fits your daily routine.</span></div>
+      <div class="feature"><div class="ico">🔐</div><b>Personal Locker</b><span>Optional locker facility available at ₹100 per month.</span></div>
+          </div>
+  </div>
+</section>
+<section class="price-highlight">
+  <div class="wrap price-highlight-inner">
+    <span class="price-kicker">MORE <span class="changing-word" id="priceMovingWord">FOCUS</span>. LESS COST.</span>
+    <h2>LOWEST-PRICE SELF STUDY LIBRARY IN HOWRAH</h2>
+    <p>Quality study facilities at a price that respects a student's budget.</p>
+    <a class="price-cta" href="#fees">Explore Membership Plans <span>→</span></a>
+  </div>
+</section>
+<section class="promise-section">
+  <div class="wrap promise-grid">
+    <div><span class="promise-kicker">YOUR SPACE. YOUR ROUTINE.</span><h2>Less distraction.<br><span>More direction.</span></h2></div>
+    <p>A calm place to sit down, stay consistent and give your goals the attention they deserve. Make your study hours count.</p>
+    <a class="promise-link" href="#join">Find your study slot <b>↗</b></a>
+  </div>
+</section>
+<section class="seat-section" id="seats">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">LIVE SEAT STATUS · LILUAH</div><h2>Find Your Study Seat</h2><p>Check all 50 seats for your preferred time slot. Member names are visible only to the admin.</p></div>
+  <div class="seat-toolbar"><div class="slot-picker"><label for="publicSlotSelect">Choose time slot</label><select id="publicSlotSelect"><option value="">Loading time slots…</option></select></div><div class="seat-legend"><span><i class="legend-dot available"></i> Available</span><span><i class="legend-dot booked"></i> Booked</span></div></div>
+  <div class="seat-summary"><div><strong id="availableCount">—</strong><span>Available</span></div><div><strong id="bookedCount">—</strong><span>Booked</span></div><div><strong>50</strong><span>Total seats</span></div></div>
+  <div id="seatGrid" class="seat-grid" aria-live="polite"><div class="seat-loading">Loading live seat status…</div></div>
+  <p id="seatBoardMessage" class="seat-board-message">Seat status updates automatically when the admin changes a booking.</p>
+  <div id="seatAdminPanel" class="seat-admin-panel" hidden>
+   <div class="admin-heading"><div><span class="admin-badge">ADMIN CONTROL</span><h3>Manage Seats & Time Slots</h3><p>Changes here are reflected on the public seat board.</p></div><button type="button" id="refreshSeats" class="admin-secondary">Refresh</button></div>
+   <div class="admin-grid">
+    <div class="admin-card"><h4>Assign / Free a Seat</h4><label for="adminSeatNumber">Seat number</label><select id="adminSeatNumber"></select><label for="adminBookingSlot">Time slot</label><select id="adminBookingSlot"></select><label for="adminMemberName">Member name (admin only)</label><input id="adminMemberName" type="text" placeholder="Enter member name"><label for="adminMemberPhone">Mobile number (admin only)</label><input id="adminMemberPhone" type="tel" placeholder="Enter mobile number"><div class="admin-actions"><button type="button" id="assignSeatBtn" class="admin-primary">Mark as Booked</button><button type="button" id="freeSeatBtn" class="admin-danger">Free Seat</button></div><p id="bookingAdminMessage" class="admin-message" aria-live="polite"></p></div>
+    <div class="admin-card"><h4>Manage Time Slots</h4><label for="manageSlotSelect">Select existing slot</label><select id="manageSlotSelect"></select><label for="manageSlotName">Slot name / timing</label><input id="manageSlotName" type="text" placeholder="e.g. 6 AM – 9 AM"><div class="admin-actions"><button type="button" id="saveSlotBtn" class="admin-primary">Add / Update Slot</button><button type="button" id="deleteSlotBtn" class="admin-danger">Delete Slot</button></div><p class="admin-hint">Deleting a slot is blocked if any seat is booked in that slot. Free those seats first.</p><p id="slotAdminMessage" class="admin-message" aria-live="polite"></p></div>
+   </div>
+   <p class="admin-security-note">Admin controls are protected by Firebase UID and Firestore security rules. Do not share your admin UID.</p>
+  </div>
+ </div>
+</section>
+<section class="fees" id="fees"><div class="wrap"><div class="section-head"><h2>Membership Fee Structure</h2><p>Select a time slot and membership duration that suits you.</p></div><div class="table-wrap"><table><thead><tr><th>Time Slot</th><th>1 Month</th><th>3 Months</th><th>6 Months</th><th>12 Months</th></tr></thead><tbody>
+<tr><td data-label="Time Slot">🌅 6 AM – 9 AM (3 hrs)</td><td class="price" data-label="1 Month">₹299</td><td class="price" data-label="3 Months">₹750</td><td class="price" data-label="6 Months">₹1,300</td><td class="price" data-label="12 Months">₹2,400</td></tr>
+<tr><td data-label="Time Slot">6 AM – 12 PM (6 hrs)</td><td class="price" data-label="1 Month">₹550</td><td class="price" data-label="3 Months">₹1,550</td><td class="price" data-label="6 Months">₹2,900</td><td class="price" data-label="12 Months">₹5,500</td></tr>
+<tr><td data-label="Time Slot">6 AM – 3 PM (9 hrs)</td><td class="price" data-label="1 Month">₹900</td><td class="price" data-label="3 Months">₹2,550</td><td class="price" data-label="6 Months">₹4,900</td><td class="price" data-label="12 Months">₹9,500</td></tr>
+<tr><td data-label="Time Slot">⭐ Any Time (6 AM – 9 PM)</td><td class="price" data-label="1 Month">₹1,400</td><td class="price" data-label="3 Months">₹3,800</td><td class="price" data-label="6 Months">₹7,400</td><td class="price" data-label="12 Months">₹14,400</td></tr>
+<tr><td data-label="Time Slot">9 AM – 3 PM (6 hrs)</td><td class="price" data-label="1 Month">₹699</td><td class="price" data-label="3 Months">₹2,000</td><td class="price" data-label="6 Months">₹3,800</td><td class="price" data-label="12 Months">₹7,300</td></tr>
+<tr><td data-label="Time Slot">9 AM – 6 PM (9 hrs)</td><td class="price" data-label="1 Month">₹1,100</td><td class="price" data-label="3 Months">₹3,000</td><td class="price" data-label="6 Months">₹5,800</td><td class="price" data-label="12 Months">₹11,200</td></tr>
+<tr><td data-label="Time Slot">12 PM – 6 PM (6 hrs)</td><td class="price" data-label="1 Month">₹699</td><td class="price" data-label="3 Months">₹2,000</td><td class="price" data-label="6 Months">₹3,800</td><td class="price" data-label="12 Months">₹7,300</td></tr>
+<tr><td data-label="Time Slot">12 PM – 9 PM (9 hrs)</td><td class="price" data-label="1 Month">₹999</td><td class="price" data-label="3 Months">₹2,800</td><td class="price" data-label="6 Months">₹5,400</td><td class="price" data-label="12 Months">₹10,400</td></tr>
+<tr><td data-label="Time Slot">3 PM – 9 PM (6 hrs)</td><td class="price" data-label="1 Month">₹650</td><td class="price" data-label="3 Months">₹1,900</td><td class="price" data-label="6 Months">₹3,600</td><td class="price" data-label="12 Months">₹6,800</td></tr>
+<tr><td data-label="Time Slot">🌙 6 PM – 9 PM (3 hrs)</td><td class="price" data-label="1 Month">₹399</td><td class="price" data-label="3 Months">₹1,000</td><td class="price" data-label="6 Months">₹1,900</td><td class="price" data-label="12 Months">₹3,600</td></tr>
+</tbody></table></div><div class="addons"><div class="addon">Registration Fee<br><strong>FREE</strong></div><div class="addon">Personal Locker<br><strong>₹100 / month</strong></div><div class="addon">Seat Reservation<br><strong>₹200 / month</strong></div></div><p class="note">* Seat allotment is handled by the library admin; students cannot select a seat themselves. Locker and seat reservation are optional monthly add-ons. Fees once paid are non-refundable.</p></div></section>
+<section class="faq-section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow faq-eyebrow">NEED TO KNOW?</div>
+      <h2>Frequently Asked Questions</h2>
+      <p>Quick answers before you begin your study journey.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary><span class="faq-number">01</span><span>How can I join the library?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Choose your preferred time slot and membership duration, fill in the Membership Enquiry form, and send it on WhatsApp. The library team will contact you to confirm seat availability and joining details.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="faq-number">02</span><span>What are the timings and membership fees?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Multiple time slots are available between 6 AM and 9 PM. Membership prices vary by time slot and duration. Please check the Membership Fee Structure above for complete details.</p></div>
+      </details>
+    </div>
+    <div class="faq-bottom"><span>Still have a question?</span><a href="#join">Send us an enquiry <b>→</b></a></div>
+  </div>
+</section>
+<section id="join" style="background:#f1f5f9"><div class="wrap"><div class="section-head"><h2>Membership Enquiry</h2><p>No login required. Fill in your details and send your enquiry directly on WhatsApp.</p></div><form id="enquiry"><div class="form-grid">
+<div><label for="name">Full name</label><input id="name" required placeholder="Enter your name"></div>
+<div><label for="phone">Mobile number</label><input id="phone" required inputmode="numeric" pattern="[0-9]{10}" placeholder="10-digit mobile number"></div>
+<div><label for="slot">Preferred time slot</label><select id="slot" required><option value="">Choose time slot</option><option>6 AM – 9 AM</option><option>6 AM – 12 PM</option><option>6 AM – 3 PM</option><option>Any Time (6 AM – 9 PM)</option><option>9 AM – 3 PM</option><option>9 AM – 6 PM</option><option>12 PM – 6 PM</option><option>12 PM – 9 PM</option><option>3 PM – 9 PM</option><option>6 PM – 9 PM</option></select></div>
+<div><label for="duration">Membership duration</label><select id="duration" required><option value="">Choose duration</option><option>1 Month</option><option>3 Months</option><option>6 Months</option><option>12 Months</option></select></div>
+<div><label for="locker">Personal locker (₹100/month)</label><select id="locker"><option>No</option><option>Yes</option></select></div>
+<div><label for="reserve">Seat reservation (₹200/month)</label><select id="reserve"><option>No</option><option>Yes</option></select></div>
+<div class="full"><label for="message">Additional message (optional)</label><textarea id="message" placeholder="Any question or preferred joining date?"></textarea></div>
+<div class="full"><button class="btn" type="submit">Send Enquiry on WhatsApp</button><p class="form-note">Online payment is not enabled yet. UPI details can be added later.</p></div>
+</div></form></div></section>
+<section class="quote-strip" aria-label="A little motivation">
+  <div class="wrap quote-strip-inner">
+    <span class="quote-mark">“</span>
+    <p><strong>Discipline Today, Freedom Tomorrow.</strong><small>Your goals deserve a place, a plan and your full focus.</small></p>
+    <span class="quote-star">✦</span>
+  </div>
+</section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="eyebrow">Visit us</div><h2>Self Study Library · Liluah</h2><p>For membership details and seat availability, contact the library team.</p><p><strong>Phone:</strong> +91 86177 56536</p><p><strong>Location:</strong> Liluah, Howrah, West Bengal</p></div><a class="btn" href="tel:+918617756536">Call Library</a></div></section>
+
+</main>
+
+<!-- Login is optional: public pages and the enquiry form remain accessible to everyone. -->
+<div class="modal-backdrop" id="authModal" aria-hidden="true">
+ <section class="auth-panel" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <button class="modal-close" id="loginClose" aria-label="Close" type="button">×</button>
+  <div class="auth-mark">📚</div><h2 id="authTitle">Student Login</h2>
+  <p id="authMessage">Login with Google or your email and password. New students can create an account here.</p>
+  <button class="google-btn" id="googleSignIn" type="button"><span>G</span> Continue with Google</button>
+  <div class="auth-divider">OR USE EMAIL</div>
+  <form class="email-auth" id="emailAuthForm">
+   <label for="loginEmail">Email address</label><input id="loginEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+   <label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters" required>
+   <div class="auth-actions"><button type="submit" id="emailLogin">Login</button><button type="button" class="secondary" id="emailRegister">Create Account</button></div>
+   <button type="button" class="text-link" id="forgotPassword">Forgot password?</button>
+   <p class="auth-status" id="emailAuthStatus" aria-live="polite"></p>
+  </form>
+  <div id="studentDashboard" class="student-dashboard" hidden>
+   <div class="signed-in-label">SIGNED IN</div><h3 id="studentName">Welcome!</h3><p id="studentEmail"></p>
+   <p class="dashboard-note">Your account is signed in. Your personal account details are private.</p><p class="dashboard-note" id="accountUidLine" hidden>Account UID: <code id="accountUid"></code> (share with the site owner only for admin setup).</p>
+   <button class="logout-btn" id="googleSignOut" type="button">Sign out</button>
+  </div>
+  <p class="auth-foot">No account needed to view fees or send an enquiry.</p>
+ </section>
+</div>
+<footer><div class="wrap">© <span id="year"></span> Self Study Library · Discipline Today, Freedom Tomorrow.</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+// Slowly rotate one small hero word to add life without distracting from the library details.
+const changingWord=document.getElementById('changingWord');
+if(changingWord && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const words=['goals.','dreams.','future.','success.'];
+ let wordIndex=0;
+ setInterval(()=>{
+   changingWord.style.opacity='0';
+   changingWord.style.transform='translateY(5px)';
+   setTimeout(()=>{
+     wordIndex=(wordIndex+1)%words.length;
+     changingWord.textContent=words[wordIndex];
+     changingWord.style.transform='translateY(0)';
+     changingWord.style.opacity='1';
+   },420);
+ },4200);
+}
+
+// A subtle rotating hero message adds movement without making the page feel crowded.
+const rotatingLine=document.getElementById('rotatingLine');
+const heroMessages=['Success Follows.','Dreams Demand Discipline.','Your Future Starts Here.','Consistency Creates Winners.','Focus. Work. Achieve.'];
+let previousMessage=0;
+if(rotatingLine && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+ setInterval(()=>{
+  let nextMessage;
+  do{nextMessage=Math.floor(Math.random()*heroMessages.length)}while(nextMessage===previousMessage);
+  previousMessage=nextMessage;
+  rotatingLine.classList.add('is-changing');
+  setTimeout(()=>{rotatingLine.textContent=heroMessages[nextMessage];rotatingLine.classList.remove('is-changing')},350);
+ },6000);
+}
+document.getElementById('enquiry').addEventListener('submit',function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`Self Study Library Membership Enquiry%0AName: ${encodeURIComponent(v('name'))}%0AMobile: ${encodeURIComponent(v('phone'))}%0ATime Slot: ${encodeURIComponent(v('slot'))}%0ADuration: ${encodeURIComponent(v('duration'))}%0ALocker: ${encodeURIComponent(v('locker'))}%0ASeat Reservation: ${encodeURIComponent(v('reserve'))}%0AMessage: ${encodeURIComponent(v('message'))}`;
+ window.open('https://wa.me/918617756536?text='+msg,'_blank');
+});
+
+// Firebase authentication: Google + Email/Password. Add real Firebase web config to enable sign-in.
+const firebaseConfig = {
+  apiKey: "AIzaSyCmRE26ToH-ar2q_sqUefDxIRMJJ7dQEx0",
+  authDomain: "self-study-library-a78c7.firebaseapp.com",
+  projectId: "self-study-library-a78c7",
+  storageBucket: "self-study-library-a78c7.firebasestorage.app",
+  messagingSenderId: "881665678718",
+  appId: "1:881665678718:web:c740dd94d0d3453ea3272f"
+};
+
+const authModal=document.getElementById('authModal');
+const openLogin=()=>{authModal.classList.add('open');authModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';setTimeout(()=>document.getElementById('loginEmail').focus(),80)};
+const closeLogin=()=>{authModal.classList.remove('open');authModal.setAttribute('aria-hidden','true');document.body.style.overflow='';document.getElementById('loginOpen').focus()};
+document.getElementById('loginOpen').addEventListener('click',openLogin);
+document.getElementById('loginClose').addEventListener('click',closeLogin);
+authModal.addEventListener('click',e=>{if(e.target===authModal)closeLogin()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLogin()});
+
+(async()=>{
+ const googleButton=document.getElementById('googleSignIn');
+ const message=document.getElementById('authMessage');
+ const status=document.getElementById('emailAuthStatus');
+ const dashboard=document.getElementById('studentDashboard');
+ const loginButton=document.getElementById('loginOpen');
+ const form=document.getElementById('emailAuthForm');
+ const emailInput=document.getElementById('loginEmail');
+ const passwordInput=document.getElementById('loginPassword');
+ const configured=Object.values(firebaseConfig).every(v=>v && !v.startsWith('PASTE_'));
+ if(!configured){
+  const explain='Login options are displayed, but secure account creation/login is not active yet. The library owner must connect Firebase Authentication and enable Google + Email/Password sign-in. No password is stored by this page.';
+  googleButton.addEventListener('click',()=>{message.textContent=explain});
+  form.addEventListener('submit',e=>{e.preventDefault();status.textContent=explain});
+  document.getElementById('emailRegister').addEventListener('click',()=>{status.textContent=explain});
+  document.getElementById('forgotPassword').addEventListener('click',()=>{status.textContent='Password reset will work after Firebase Email/Password authentication is connected.'});
+  return;
+ }
+ try{
+  const appModule=await import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js');
+  const authModule=await import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js');
+  const dbModule=await import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js');
+  const app=appModule.initializeApp(firebaseConfig);
+  const auth=authModule.getAuth(app);
+  window.libraryDb=dbModule.getFirestore(app);
+  window.libraryFs=dbModule;
+  window.libraryAuth=auth;
+  const provider=new authModule.GoogleAuthProvider();
+  const showError=err=>{status.textContent=err.code==='auth/email-already-in-use'?'This email already has an account. Please login.':err.code==='auth/weak-password'?'Please choose a stronger password (at least 6 characters).':err.code==='auth/invalid-credential'?'Email or password is incorrect.':(err.message||'Please try again.');};
+  googleButton.addEventListener('click',async()=>{
+   googleButton.disabled=true;googleButton.textContent='Connecting…';
+   try{await authModule.signInWithPopup(auth,provider)}catch(err){message.textContent=err.message||'Google login failed.'}
+   finally{googleButton.disabled=false;googleButton.innerHTML='<span>G</span> Continue with Google'}
+  });
+  form.addEventListener('submit',async e=>{
+   e.preventDefault();status.textContent='Signing in…';
+   try{await authModule.signInWithEmailAndPassword(auth,emailInput.value.trim(),passwordInput.value);status.textContent='Login successful.'}
+   catch(err){showError(err)}
+  });
+  document.getElementById('emailRegister').addEventListener('click',async()=>{
+   if(!form.reportValidity())return;
+   status.textContent='Creating your account…';
+   try{await authModule.createUserWithEmailAndPassword(auth,emailInput.value.trim(),passwordInput.value);status.textContent='Account created successfully.'}
+   catch(err){showError(err)}
+  });
+  document.getElementById('forgotPassword').addEventListener('click',async()=>{
+   const email=emailInput.value.trim();
+   if(!email){status.textContent='Enter your email address first.';emailInput.focus();return}
+   try{await authModule.sendPasswordResetEmail(auth,email);status.textContent='Password reset email sent. Check your inbox.'}
+   catch(err){showError(err)}
+  });
+  authModule.onAuthStateChanged(auth,user=>{
+   if(user){dashboard.hidden=false;document.getElementById('studentName').textContent='Welcome, '+(user.displayName||'Student')+'!';document.getElementById('studentEmail').textContent=user.email||'';document.getElementById('accountUid').textContent=user.uid;document.getElementById('accountUidLine').hidden=false;googleButton.hidden=true;form.hidden=true;document.querySelector('.auth-divider').hidden=true;message.textContent='You are successfully signed in.';loginButton.textContent='My Account';}
+   else{dashboard.hidden=true;document.getElementById('accountUidLine').hidden=true;googleButton.hidden=false;form.hidden=false;document.querySelector('.auth-divider').hidden=false;loginButton.textContent='Login / Sign Up';}
+   if(window.refreshSeatBoard)window.refreshSeatBoard(user);
+  });
+  document.getElementById('googleSignOut').addEventListener('click',()=>authModule.signOut(auth));
+ }catch(err){message.textContent='Login system could not load. Please check your Firebase configuration and internet connection.';}
+})();
+
+// Slowly rotate supporting words in two more sections; timing is deliberately calm.
+(function(){
+ const items=[
+  {el:document.getElementById('facilityMovingWord'),words:['comfortable','peaceful','productive','focused']},
+  {el:document.getElementById('priceMovingWord'),words:['FOCUS','COMFORT','VALUE','DISCIPLINE']}
+ ];
+ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ items.forEach(({el,words})=>{
+  if(!el)return; let i=0;
+  setInterval(()=>{
+   el.style.opacity='0';
+   setTimeout(()=>{i=(i+1)%words.length;el.textContent=words[i];el.style.opacity='1'},350);
+  },4800);
+ });
+})();
+
+
+// Seat board + admin tools. Public users can see status only; member details live in a private collection.
+(function(){
+ const ADMIN_UID='PASTE_ADMIN_UID_HERE'; // Replace with the owner's Firebase Authentication UID.
+ const DEFAULT_SLOTS=['6 AM – 9 AM','6 AM – 12 PM','6 AM – 3 PM','Any Time (6 AM – 9 PM)','9 AM – 3 PM','9 AM – 6 PM','12 PM – 6 PM','12 PM – 9 PM','3 PM – 9 PM','6 PM – 9 PM'];
+ const $=id=>document.getElementById(id);let currentUser=null,slots=[],bookings=[],unsubBookings=null,selectedSlotId='';
+ const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+Math.random().toString(36).slice(2,6);
+ const msg=(id,text)=>{if($(id))$(id).textContent=text};const escapeHtml=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const admin=()=>!!(currentUser&&ADMIN_UID!=='PASTE_ADMIN_UID_HERE'&&currentUser.uid===ADMIN_UID);
+ const fs=()=>window.libraryFs,db=()=>window.libraryDb;
+ function fillSelect(el,items,selected){if(!el)return;el.innerHTML='';if(el.id==='manageSlotSelect'){const fresh=document.createElement('option');fresh.value='';fresh.textContent='＋ Add a new time slot';el.appendChild(fresh);}items.forEach(x=>{const o=document.createElement('option');o.value=x.id;o.textContent=x.name;el.appendChild(o)});if(selected&&items.some(x=>x.id===selected))el.value=selected;else if(el.id==='manageSlotSelect')el.value='';}
+ async function loadSlots(){if(!db())return;const snap=await fs().getDocs(fs().collection(db(),'librarySlots'));slots=snap.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(a.name||'').localeCompare(b.name||''));if(!slots.length&&admin()){for(const name of DEFAULT_SLOTS){await fs().setDoc(fs().doc(db(),'librarySlots',slug(name)),{name,createdAt:fs().serverTimestamp()});}const again=await fs().getDocs(fs().collection(db(),'librarySlots'));slots=again.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(a.name||'').localeCompare(b.name||''));}
+  const opts=slots.map(x=>({id:x.id,name:x.name}));fillSelect($('publicSlotSelect'),opts,selectedSlotId);fillSelect($('adminBookingSlot'),opts,selectedSlotId);fillSelect($('manageSlotSelect'),opts,selectedSlotId);if(!selectedSlotId&&slots[0])selectedSlotId=slots[0].id;if($('publicSlotSelect'))$('publicSlotSelect').value=selectedSlotId;if($('adminBookingSlot'))$('adminBookingSlot').value=selectedSlotId;renderBoard();}
+ function renderBoard(){const grid=$('seatGrid');if(!grid)return;const slot=slots.find(x=>x.id===selectedSlotId);if(!slot){grid.innerHTML='<div class="seat-loading">No time slots have been configured yet. Please check again later.</div>';return;}const map=new Map(bookings.filter(b=>b.slotId===selectedSlotId).map(b=>[Number(b.seatNumber),b]));let booked=0,html='';for(let n=1;n<=50;n++){const b=map.get(n);if(b)booked++;html+=`<div class="seat-card ${b?'is-booked':''}" aria-label="Seat ${n} ${b?'booked':'available'}"><span>SEAT ${String(n).padStart(2,'0')}</span><small>${b?'● BOOKED':'● AVAILABLE'}</small>${b&&admin()&&b.memberName?`<small>${escapeHtml(b.memberName)}</small>`:''}</div>`;}grid.innerHTML=html;$('availableCount').textContent=50-booked;$('bookedCount').textContent=booked;}
+ async function loadBookings(){if(!db())return;const snap=await fs().getDocs(fs().collection(db(),'seatBookings'));bookings=snap.docs.map(d=>({id:d.id,...d.data()}));if(admin()){const privateSnap=await fs().getDocs(fs().collection(db(),'privateSeatMembers'));const privateMap=new Map(privateSnap.docs.map(d=>[d.id,d.data()]));bookings=bookings.map(b=>({...b,memberName:privateMap.get(b.id)?.memberName||''}));}renderBoard();}
+ window.refreshSeatBoard=async function(user){currentUser=user||null;const panel=$('seatAdminPanel');if(panel)panel.hidden=!admin();if(!db()){msg('seatBoardMessage','Live seat status is not connected yet. Please complete the Firebase Firestore setup.');return;}try{await loadSlots();await loadBookings();if(unsubBookings)unsubBookings();unsubBookings=fs().onSnapshot(fs().collection(db(),'seatBookings'),snap=>{bookings=snap.docs.map(d=>({id:d.id,...d.data()}));renderBoard();},err=>msg('seatBoardMessage','Could not load seat status. Check Firestore security rules.'));if(!admin()&&ADMIN_UID==='PASTE_ADMIN_UID_HERE')msg('seatBoardMessage','Live seat status is being prepared. Admin must complete the secure Firebase setup before bookings can be managed.');else msg('seatBoardMessage','Live seat status · Liluah. Member names are private and visible only to the admin.');}catch(e){msg('seatBoardMessage','Firestore is not ready. Please enable Firestore and publish the security rules.');console.error(e);}};
+ $('publicSlotSelect').addEventListener('change',e=>{selectedSlotId=e.target.value;if($('adminBookingSlot'))$('adminBookingSlot').value=selectedSlotId;renderBoard();});
+ $('adminSeatNumber').innerHTML=Array.from({length:50},(_,i)=>`<option value="${i+1}">Seat ${i+1}</option>`).join('');
+ $('adminBookingSlot').addEventListener('change',e=>{selectedSlotId=e.target.value;$('publicSlotSelect').value=selectedSlotId;renderBoard();});
+ $('manageSlotSelect').addEventListener('change',e=>{const s=slots.find(x=>x.id===e.target.value);$('manageSlotName').value=s?.name||'';});
+ $('assignSeatBtn').addEventListener('click',async()=>{if(!admin())return msg('bookingAdminMessage','Admin access required.');const seat=Number($('adminSeatNumber').value),slotId=$('adminBookingSlot').value,slot=slots.find(x=>x.id===slotId),name=$('adminMemberName').value.trim(),phone=$('adminMemberPhone').value.trim();if(!slot||!name)return msg('bookingAdminMessage','Select a slot and enter the member name.');const id=`seat${String(seat).padStart(2,'0')}_${slotId}`;try{await fs().setDoc(fs().doc(db(),'seatBookings',id),{seatNumber:seat,slotId,slotName:slot.name,status:'booked',updatedAt:fs().serverTimestamp()});await fs().setDoc(fs().doc(db(),'privateSeatMembers',id),{seatNumber:seat,slotId,memberName:name,memberPhone:phone,updatedAt:fs().serverTimestamp()});$('adminMemberName').value='';$('adminMemberPhone').value='';msg('bookingAdminMessage',`Seat ${seat} marked as booked.`);await loadBookings();}catch(e){msg('bookingAdminMessage','Could not save. Check admin UID and Firestore rules.');console.error(e);}});
+ $('freeSeatBtn').addEventListener('click',async()=>{if(!admin())return msg('bookingAdminMessage','Admin access required.');const seat=Number($('adminSeatNumber').value),slotId=$('adminBookingSlot').value,id=`seat${String(seat).padStart(2,'0')}_${slotId}`;try{await fs().deleteDoc(fs().doc(db(),'seatBookings',id));await fs().deleteDoc(fs().doc(db(),'privateSeatMembers',id));msg('bookingAdminMessage',`Seat ${seat} is now available.`);await loadBookings();}catch(e){msg('bookingAdminMessage','Could not free this seat. Check Firestore rules.');console.error(e);}});
+ $('saveSlotBtn').addEventListener('click',async()=>{if(!admin())return msg('slotAdminMessage','Admin access required.');const name=$('manageSlotName').value.trim(),oldId=$('manageSlotSelect').value;if(!name)return msg('slotAdminMessage','Enter a time slot name.');try{if(oldId){await fs().updateDoc(fs().doc(db(),'librarySlots',oldId),{name,updatedAt:fs().serverTimestamp()});msg('slotAdminMessage','Time slot updated.');}else{const id=slug(name);await fs().setDoc(fs().doc(db(),'librarySlots',id),{name,createdAt:fs().serverTimestamp()});msg('slotAdminMessage','New time slot added.');}selectedSlotId=oldId||'';await loadSlots();}catch(e){msg('slotAdminMessage','Could not save slot. Check Firestore rules.');console.error(e);}});
+ $('deleteSlotBtn').addEventListener('click',async()=>{if(!admin())return msg('slotAdminMessage','Admin access required.');const id=$('manageSlotSelect').value;if(!id)return msg('slotAdminMessage','Select a slot first.');try{const hasBooking=bookings.some(b=>b.slotId===id);if(hasBooking)return msg('slotAdminMessage','This slot has booked seats. Free all its seats before deleting.');await fs().deleteDoc(fs().doc(db(),'librarySlots',id));selectedSlotId='';msg('slotAdminMessage','Time slot deleted.');await loadSlots();}catch(e){msg('slotAdminMessage','Could not delete slot.');console.error(e);}});
+ $('refreshSeats').addEventListener('click',()=>window.refreshSeatBoard(currentUser));
+})();
+
+</script>
+</body></html>
